@@ -148,4 +148,5 @@ elif user_choice== 3 and comp_choice==2:
 elif user_choice==comp_choice:
     print("its a draw")
 else:
-    print("invalid input")
+    print("invalid input, your game is over")
+
